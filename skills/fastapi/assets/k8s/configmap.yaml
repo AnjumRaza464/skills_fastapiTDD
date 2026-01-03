@@ -1,0 +1,12 @@
+# Kubernetes ConfigMap for FastAPI Application
+# Usage: kubectl apply -f k8s/configmap.yaml
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: fastapi-config
+data:
+  ENVIRONMENT: "production"
+  API_V1_PREFIX: "/api/v1"
+  CORS_ORIGINS: '["https://example.com","https://www.example.com"]'
+  DEBUG: "false"
